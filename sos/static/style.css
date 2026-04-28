@@ -1,0 +1,1586 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+
+body{
+    width: 100%;
+    height: 100vh;
+}
+
+.welcome{
+    width: 100%;
+    height: 100%;
+    background: url(img/welcome/bgimage.png);
+    background-size: contain;
+    background-size: cover;
+    background-position: bottom center
+}
+
+.welcome-nav-bar{
+    position: relative;
+    top: 3%;
+    width: 80%;
+    margin-right: auto;
+    margin-left: auto;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.welcome-logo{
+    width: 4.58%;
+    height: 4.58%;
+}
+
+.welcome-nav-bar-menu {
+    margin-top:2%;
+    font-size: 12px;
+    font-family: "Open Sans";
+    font-weight: 700;
+    width: 50%;
+    color: white;
+    list-style: none;
+    display: flex;
+    justify-content: space-between;
+    text-transform: uppercase;
+}
+
+.menu{
+    display: none;
+}
+
+.burger-checkbox {
+  position: absolute;
+  visibility: hidden;
+}
+
+.burger {
+  position: relative;
+  z-index: 1;
+  cursor: pointer;
+  display: block;
+  position: relative;
+  border: none;
+  background: transparent;
+  width: 40px;
+  height: 26px;
+}
+
+.burger::before,
+.burger::after {
+  content: '';
+  left: 0;
+  position: absolute;
+  display: block;
+  width: 100%;
+  height: 4px;
+  border-radius: 10px;
+  background: #000;
+}
+
+.burger::before {
+  top: 0;
+  box-shadow: 0 11px 0 #000;
+  transition: box-shadow .3s .15s, top .3s .15s, transform .3s;
+}
+
+.burger::after {
+  bottom: 0;
+  transition: bottom .3s .15s, transform .3s;
+}
+
+.burger-checkbox:checked + .burger::before {
+  top: 11px;
+  transform: rotate(45deg);
+  box-shadow: 0 6px 0 rgba(0,0,0,0);
+  transition: box-shadow .15s, top .3s, transform .3s .15s;
+}
+
+.burger-checkbox:checked + .burger::after {
+  bottom: 11px;
+  transform: rotate(-45deg);
+  transition: bottom .3s, transform .3s .15s;
+}
+
+.menu-list {
+  top: 0;
+  left: 0;
+  position: absolute;
+  display: grid;
+  gap: 12px;
+  padding: 42px 0;
+  margin: 0;
+  background:#786614;
+  list-style-type: none;
+  transform: translateX(-200%);
+  transition: .3s;
+  width: 200px;
+  z-index: 4;
+}
+
+.menu-item {
+  display: block;
+  padding: 8px;
+  color: white;
+  font-size: 18px;
+  text-align: center;
+  text-decoration: none;
+}
+
+.menu-item:hover {
+  background: rgba(255,255,255,.2)
+}
+
+.burger-checkbox:checked ~ .menu-list {
+  transform: translateX(0);
+}
+
+.welcome-nav-bar-language-logo{
+    margin-top: 2.5%;
+    width: 10%;
+    height: 100%;
+    display: flex;
+    justify-content: space-between;
+}
+
+.welcome-nav-bar-language{
+    list-style:  none;
+    font-size: 12px;
+    font-family: "Open Sans";
+    font-weight: 700;
+    color: white;
+    text-transform: uppercase;
+}
+
+.welcome-nav-bar-line{
+    width:0.9%;
+    background-color: whitesmoke;
+}
+
+.welcome-nav-bar-language-logo-icons img{
+    width: 45%;
+}
+
+.welcome-content{
+    position: relative;
+    top: 5%;
+    width: 80%;
+    margin-left: auto;
+    margin-right: auto;
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+}
+
+.welcome-content-text{
+    width: 80%;
+    height: 30%;
+    display: flex;
+    flex-direction: column;
+    text-align: center;
+    margin-left: auto;
+    margin-right: auto;
+    position: relative;
+    top:20%;
+    color: white;
+}
+
+.welcome-content-text p{
+    font-family: "Bebas Neue";
+    font-weight:700 ;
+    font-size: 80px;
+}
+
+#welcome-content-description{
+    font-size: 24px;
+}
+
+.welcome-content-button{
+    width: 25%;
+    height: 20%;
+    background-color: #FFB548;
+    color: black;
+    margin-left: auto;
+    margin-right: auto;
+    position: relative;
+    top: 30%;
+    border-style: none;
+    display: flex;
+    gap: 5%;
+    font-family: "Open Sans";
+    font-weight: 700;
+    font-size: 16px;
+    padding: 1%;
+    align-items: center; 
+    justify-content: center;
+}
+
+.welcome-content-button-line{
+    width: 1.5px;
+    height: 100%;
+    background-color: black;
+}
+
+.welcome-bottom{
+    width: 15%;
+    height: 15%;
+    margin-left: auto;
+    margin-right: auto;
+    position: relative;
+    top: 45%;
+    left: 5%;
+}
+
+.welcome-bottom-text{
+    font-family: "Open Sans";
+    font-weight: 700;
+    font-size: 12px;
+    color: white;
+}
+
+.welcome-bottom-img{
+    position: relative;
+    left: 5%;
+    top: 5%;
+}
+
+.game{
+    width: 100%;
+    height: 100%;
+    background: url(img/game/bgimage2.png);
+    color: white;
+    display: flex;
+    position: relative;
+}
+
+.game:before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(0, 0, 0, 0.3 ); 
+  z-index: 1;
+}
+
+.game-text{
+    width: 50%;
+    height: 50%;
+    position: relative;
+    top: 30%;
+    left:10%;
+    font-family: "Bebas Neue";
+    font-weight: 700;
+    z-index: 4;
+}
+
+.game-text-title{
+    font-size: 24px;
+}
+
+.game-text-discription{
+    width: 50%;
+    font-size: 80px;
+}
+
+.game-text-line{
+    width: 100%;
+    height: 3px;
+    background-color: white;
+    z-index: 4;
+    position: relative;
+}
+
+.game-text-instructions{
+    position: relative;
+    left: 20%;
+    top: 10%;
+    width: 35%;
+    font-family: "Open Sans";
+    font-weight: 400;
+    font-size: 18px;
+}
+
+.game-text-instructions-solutions{
+    position: relative;
+    left: 20%;
+    top: 15%;
+    width: 35%;
+    font-family: "Open Sans";
+    font-weight: 400;
+    font-size: 18px;
+}
+
+.game-container{
+    width: 50% ;
+    height: 100%;
+}
+
+.game-container-slider{
+    width: 30%;
+    height: 65%;
+    position: absolute;
+}
+
+.game-container-slider img{
+    width: 100%;
+    height: 100%;
+}
+
+.game-container-slider-monument{
+    z-index: 3;
+    position: absolute;
+    border-radius: 7%;
+    top: 30%;
+}
+
+.game-container-slider-beast{
+    z-index: 2;
+    position: absolute;
+    left: 5%;
+    top: 35%;
+    border-radius: 7%;
+}
+
+.game-container-slider-background{
+    position: relative;
+    left: 10%;
+    top: 40%;
+    z-index: 1;
+    border-radius: 7%;
+}
+
+.game-container-arrow{
+    width: 3%;
+    height: 3%;
+    position: relative;
+    left: 80%;
+    top: 55%;
+}
+
+.peculiarities{
+    width: 100%;
+    height: 100vh;
+    background: url(img/peculiarities/426f03f4ea146c6d699149f16d248c8cddab4e09.jpg) no-repeat center center;
+    background-size: 100% 100%;
+    position: relative;
+}
+
+.peculiarities:before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(0, 0, 0, 0.5 ); 
+  z-index: 1;
+}
+
+.peculiarities-text{
+    z-index: 2;
+    width: 30%;
+    height: 30%;
+    position: relative;
+    left: 65%;
+    top: 20%;
+}
+
+.peculiarities-text p{
+    font-family: "Bebas Neue";
+    font-weight: 700;
+    color: white;
+    font-size: 24px;
+}
+
+#peculiarities-text-discription{
+    font-size: 80px;
+    z-index: 2;
+}
+
+.peculiarities-instructions{
+    z-index: 2;
+    width: 13%;
+    height: 30%;
+    position: relative;
+    left: 65%;
+    top: 10%;
+}
+
+.peculiarities-instructions-title{
+    color: #FFB548;
+    font-family: "Bebas Neue";
+    font-size: 36px;
+    font-weight: 700;
+    margin-top: 10%;
+}
+
+.peculiarities-instructions-description{
+    color: white;
+    font-family: "Open Sans";
+    font-weight: 400;
+    font-size: 18px;
+    margin-top: 10%;
+}
+
+.system{
+    width: 100%;
+    height: 100vh;
+    background: url(img/system/d3c1c6ac96f8f98d3c7f094f7989d6923b5d9c3d.png) no-repeat center center;
+    background-size: 100% 100%;
+    display: flex;
+    position: relative;
+    flex-direction: column;
+}
+
+.system:before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(0, 0, 0, 0.3 ); 
+  z-index: 1;
+}
+
+.system-text{
+    margin-left: auto;
+    margin-right: auto;
+    z-index: 2;
+    position: relative;
+    top: 10%;
+}
+
+.system-text p{
+    position: relative;
+    top: 15%;
+    font-family: "Bebas Neue";
+    font-weight: 700;
+    text-align: center;
+    color: white;
+}
+
+.systeem-text-title{
+    font-size: 24px;
+}
+
+.system--text-discription{
+    font-size: 80px;
+}
+
+.system-table{
+    width: 40%;
+    height: 45%;
+    border-style: solid;
+    border-color:#525252;
+    position: relative;
+    top: 25%;
+    left: 10%;
+    display: grid;
+    grid-template-columns: repeat(2,1fr);
+    grid-template-rows: repeat(3,1fr);
+    border-width: 2px;
+}
+
+.system-table div{
+    border-width: 2px;
+    border-style: solid;
+    border-color: #525252;
+    color: white;
+}
+
+.system-table-title{
+    font-family: "Bebas Neue";
+    font-weight: 700;
+    font-size: 24px;
+    line-height: 100%;
+    letter-spacing: 2px;
+    color: #FFB548;
+    padding: 3%;
+}
+
+.system-table-discription{
+    font-family: "Open Sans";
+    font-weight: 400;
+    font-size: 18px;
+    line-height: 22px;
+    letter-spacing: 0px;
+    padding: 3%;
+    color: white;
+}
+
+.system-table-footer{
+    grid-column: 1/-1;
+}
+
+.people{
+    width: 100%;
+    height: 100vh;
+    background: url(img/system/e3845cb80fc3055b670baa8d80f62f219b949c67.png) no-repeat center center;
+    background-size: 100% 100%;
+    display: flex;
+    position: relative;
+}
+
+.people:before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(0, 0, 0, 0.3 ); 
+  z-index: 1;
+}
+
+.people-text{
+    z-index: 2;
+    width: 50%;
+    height: 100%;
+}
+
+.people-text-content{
+    width: 50%;
+    height: 65%;
+    position: relative;
+    left: 10%;
+    top: 35%;
+}
+
+.people-text p{
+    color: white;
+}
+
+.people-text-question, .people-text-title{
+    font-family: "Bebas Neue";
+    font-weight: 700;
+}
+
+.people-text-question{
+    font-size: 24px;
+    margin-bottom: 3%;
+}
+
+.people-text-title{
+    font-size: 80px;
+    margin-bottom: 5%;
+}
+
+.people-text-discription{
+    font-family: "Open Sans";
+    font-weight: 400;
+    font-size: 18px;
+    width: 60%;
+}
+
+#people-text-button{
+    margin-top: 5%;
+    width: 45%;
+    height: 10%;
+    background-color: #FFB548;
+    color: black;
+    position: relative;
+    border-style: none;
+    border-radius: 7px;
+    font-family: "Open Sans";
+    font-weight: 700;
+    font-size: 16px;
+    align-items: center; 
+    justify-content: center;
+}
+
+.card-people{
+    width: 50%;
+    height: 100%;
+    z-index: 2;
+}
+
+.cerd-people-evan{
+    position: relative;
+    top: 10%;
+    left: 30%;
+    display: flex;
+    width: 40%;
+    height: 20%;
+    background-color: #FFFFFF14;
+    border-radius: 7%;
+    flex-direction: column;
+}
+
+.cerd-people-evan-data{
+    width: 100%;
+    height: 70%;
+    display: flex;
+    flex-direction: column;
+}
+
+.cerd-people-evan-data p{
+    position: relative;
+    left: 25%;
+    bottom: 30%;
+}
+
+.cerd-people-evan-data-avatar{
+    width: 20%;
+    border-radius: 50%;
+    margin-top: 2%;
+    margin-left: 2%;
+}
+
+.cerd-people-evan-data-avatar-logo{
+    width: 5%;
+    position: relative;
+    left: 90%;
+    bottom: 70%;
+}
+
+.cerd-people-evan-data-name{
+    font-family: "Bebas Neue";
+    font-weight: 700;
+    font-size: 24px;
+    line-height: 100%;
+    letter-spacing: 2px;
+    color: #FFB548;
+}
+
+.cerd-people-evan-data-hobby{
+    font-family: "Open Sans";
+    font-weight: 400;
+    font-size: 18px;
+    line-height: 22px;
+    letter-spacing: 0px;
+    text-align: justify;
+    color:#525252;
+}
+
+.cerd-people-evan-discription{
+    font-family: "Open Sans";
+    font-weight: 400;
+    font-size: 18px;
+    line-height: 100%;
+    letter-spacing: 0px;
+    color:white;
+    position: relative;
+    left: 5%;
+    bottom: 5%;
+    width: 100%;
+}
+
+.cerd-people-evan-date{
+    font-family: "Open Sans";
+    font-weight: 400;
+    font-size: 18px;
+    line-height: 100%;
+    letter-spacing: 0px;
+    color: #525252;
+    left: 5%;
+    top: 2%;
+    position: relative;
+}
+
+.card-people-jada{
+    position: relative;
+    top: 20%;
+    right: 10%;
+    display: flex;
+    width: 40%;
+    height: 20%;
+    background-color: #FFFFFF14;
+    border-radius: 7%;
+    flex-direction: column;
+}
+
+.cerd-people-jada-data{
+    width: 100%;
+    height: 70%;
+    display: flex;
+    flex-direction: column;
+}
+
+.cerd-people-jada-data p{
+    position: relative;
+    left: 25%;
+    bottom: 30%;
+}
+
+.cerd-people-jada-data-avatar{
+    width: 20%;
+    border-radius: 50%;
+    margin-top: 2%;
+    margin-left: 2%;
+}
+
+.cerd-people-jada-data-avatar-logo{
+    width: 5%;
+    position: relative;
+    left: 90%;
+    bottom: 70%;
+}
+
+.cerd-people-jada-data-name{
+    font-family: "Bebas Neue";
+    font-weight: 700;
+    font-size: 24px;
+    line-height: 100%;
+    letter-spacing: 2px;
+    color: #FFB548;
+}
+
+.cerd-people-jada-data-hobby{
+    font-family: "Open Sans";
+    font-weight: 400;
+    font-size: 18px;
+    line-height: 22px;
+    letter-spacing: 0px;
+    text-align: justify;
+    color:#525252;
+}
+
+.cerd-people-jada-discription{
+    font-family: "Open Sans";
+    font-weight: 400;
+    font-size: 18px;
+    line-height: 100%;
+    letter-spacing: 0px;
+    color:white;
+    position: relative;
+    left: 5%;
+    bottom: 15%;
+    width: 70%;
+}
+
+.cerd-people-jada-date{
+    font-family: "Open Sans";
+    font-weight: 400;
+    font-size: 18px;
+    line-height: 100%;
+    letter-spacing: 0px;
+    color: #525252;
+    left: 5%;
+    bottom: 4%;
+    position: relative;
+}
+
+.card-people-aaron{
+    position: relative;
+    left: 20%;
+    top: 30%;
+    display: flex;
+    width: 40%;
+    height: 20%;
+    background-color: #FFFFFF14;
+    border-radius: 7%;
+    flex-direction: column;
+}
+
+.cerd-people-aaron-data{
+    width: 100%;
+    height: 70%;
+    display: flex;
+    flex-direction: column;
+}
+
+.cerd-people-aaron-data p{
+    position: relative;
+    left: 25%;
+    bottom: 35%;
+}
+
+.cerd-people-aaron-data-avatar{
+   width: 20%;
+    border-radius: 50%;
+    margin-top: 2%;
+    margin-left: 2%;
+}
+
+.cerd-people-aaron-data-avatar-logo{
+    width: 5%;
+    position: relative;
+    left: 90%;
+    bottom: 70%;
+}
+
+.cerd-people-aaron-data-name{
+    font-family: "Bebas Neue";
+    font-weight: 700;
+    font-size: 24px;
+    line-height: 100%;
+    letter-spacing: 2px;
+    color: #FFB548;
+}
+
+.cerd-people-aaron-data-hobby{
+    font-family: "Open Sans";
+    font-weight: 400;
+    font-size: 18px;
+    line-height: 22px;
+    letter-spacing: 0px;
+    text-align: justify;
+    color:#525252;
+}
+
+.cerd-people-aaron-discription{
+    font-family: "Open Sans";
+    font-weight: 400;
+    font-size: 18px;
+    line-height: 100%;
+    letter-spacing: 0px;
+    color:white;
+    position: relative;
+    left: 5%;
+    bottom: 15%;
+    line-height: 150%;
+    width: 90%;
+}
+
+.cerd-people-aaron-date{
+    font-family: "Open Sans";
+    font-weight: 400;
+    font-size: 18px;
+    line-height: 100%;
+    letter-spacing: 0px;
+    color: #525252;
+    left: 5%;
+    bottom: 7%;
+    position: relative;
+}
+
+.connection{
+    width: 100%;
+    height: 100vh;
+    background-color: black;
+    display: flex;
+    position: relative;
+}
+
+.connection-img{
+    width: 50%;
+    height: 70%;
+}
+
+.connection-img img{
+    width: 65%;
+    height: 100%;
+    transform: translate(40%, 10%);
+    filter: brightness(50%);
+}  
+
+.connection-text{
+    color: white;
+    width: 50%;
+    height: 70%;
+    margin-top: 10%;
+}
+
+.connection-text-question, .connection-text-title{
+    font-family: "Bebas Neue";
+    font-weight: 700;
+}
+
+.connection-text-question{
+    font-size: 24px;
+}
+
+.connection-text-title{
+    font-size: 80px;
+}
+
+.connection-text-discription{
+    position: relative;
+    font-family: "Open Sans";
+    font-weight:400;
+    font-size: 18px;
+    width: 60%;
+    top: 5%;
+}
+
+.connection-text-search{
+    position: relative;
+    top: 10%;
+    width: 100%;
+    height: 40%;
+}
+
+#connection-text-search-input{
+    width: 30%;
+    height: 20%;
+    background-color:#FFFFFF30;
+    border-style: none;
+    border-radius: 7px;
+    color:#FFB548;
+}
+
+#connection-text-search-button{
+    width: 27%;
+    height: 20%;
+    background-color: #FFB548;
+    color: black;
+    position: relative;
+    border-style: none;
+    border-radius: 7px;
+    font-family: "Open Sans";
+    font-weight: 700;
+    font-size: 16px;
+    align-items: center; 
+    justify-content: center;
+    position: relative;
+    left: 3%;
+}
+
+.botton-bar{
+    width: 70%;
+    color: white;
+    height: 20%;
+    flex-direction: column;
+    position: absolute;
+    bottom: 0%;
+    left: 47%; 
+    transform: translateX(-50%); 
+    display: flex;
+}
+
+.botton-bar-lineline{
+    width: 100%;
+    height: 2%;
+    background-color: #525252;
+    position: relative;
+    top: 20%;
+}
+
+.botton-bar-logo{
+    width: 5%;
+}
+
+.botton-bar-top{
+    display: flex;
+    justify-content: space-between;
+    width: 100%;
+    align-items: center;
+}
+
+.botton-bar-menu{
+    display: flex;
+    list-style: none;
+    justify-content: space-between;
+    width: 50%;
+    height: 15%;
+    font-family: "Open Sans";
+    font-weight: 700;
+    font-size: 12px;
+    line-height: 100%;
+    letter-spacing: 10%;
+    text-align: right;
+    text-transform: uppercase;
+}
+
+.botton-bar-logo-applications{
+    display: flex;
+    justify-content: space-between;
+    width: 20%;
+    align-items: center;
+}
+
+.botton-bar-logo-applications img{
+    width: 7%;
+    height: 7%;
+}
+
+#botton-bar-logo-applications-facebook{
+    width: 4%;
+    height: 4%;
+}
+
+.botton-bar-down-text{
+    display: flex;
+    justify-content: space-between;
+    width: 100%;
+    position: relative;
+    top: 35%;
+}
+
+.botton-bar-down-text-company{
+    font-family:" Open Sans";
+    font-weight: 400;
+    font-size: 14px;
+    line-height: 100%;
+    letter-spacing: 0px;
+}
+
+.botton-bar-down-text-legal-links{
+    font-family: "Open Sans";
+    font-weight: 700;
+    font-size: 12px;
+    line-height: 100%;
+    letter-spacing: 10%;
+    text-align: right;
+    text-transform: uppercase;
+}
+
+@media (min-width:1520px){
+    .welcome-content-button{
+        font-size: 12px;
+    }
+
+    .people-text-discription{
+        width: 100%;
+    }
+
+    #people-text-button{
+        font-size: 12px;
+        width: 50%;
+    }
+
+    .cerd-people-evan-data p{
+       bottom: 25%;
+    }  
+    
+    .cerd-people-evan-data-avatar-logo{
+        bottom: 50%;
+    }
+
+    .cerd-people-evan-discription{
+        width: 80%;
+        line-height: 100%;
+        bottom: 10%;
+        font-size: 15px ;
+    }
+
+    .cerd-people-evan-date{
+        top: 0%;
+        margin-bottom: 5%;
+    }
+
+    .cerd-people-jada-data p{
+       bottom: 40%;
+    }  
+    
+    .cerd-people-jada-data-avatar-logo{
+        bottom: 50%;
+    }
+
+    .cerd-people-jada-discription{
+        width: 80%;
+        line-height: 100%;
+        bottom: 15%;
+        font-size: 15px;
+    }
+
+
+    .cerd-people-jada-date{
+        top: 0%;
+        margin-bottom: 10%;
+    }
+
+     .cerd-people-aaron-data p{
+       bottom: 25%;
+    }  
+    
+    .cerd-people-aarondata-avatar-logo{
+        bottom: 50%;
+    }
+
+    .cerd-people-aaron-discription{
+        width: 70%;
+        line-height: 100%;
+        bottom: 15%;
+        font-size:15px ;
+    }
+
+    .cerd-people-aaron-date{
+        top: 0%;
+    }
+
+}
+
+@media (min-width:1000px) and (max-width:1520px){
+
+    .welcome-content-button{
+        font-size:10px ;
+    }
+
+    .welcome-nav-bar-language-logo{
+        width: 20%;
+    }
+
+    .welcome-nav-bar-language-logo-icons img{
+        width: 30%;
+    }
+
+    .game-text-discription{
+        font-size: 50px;
+    }
+
+    .game-text-instructions{
+        width: 55%;
+    }
+
+    .peculiarities-instructions{
+        width: 30%;
+    }
+
+    .system-table{
+        border-width: 1px;
+    }
+
+    .system-table div{
+        border-width: 1px;
+    }
+
+    .people-text-content{
+        width: 100%;
+    }
+
+    .cerd-people-evan{
+        width: 70%;
+        right: 0%;
+        left: 15%;
+    }
+
+    .cerd-people-evan-data-name,.cerd-people-evan-data-hobby{
+        width: 90%;
+    }
+
+    .card-people-jada{
+        width: 70%;
+       
+    }
+
+    .card-people-aaron{
+        width: 70%;
+        right: 0%;
+        left: 15%;
+    }
+
+    .cerd-people-aaron-data-name,.cerd-people-aaron-data-hobby{
+        width: 90%;
+    }
+
+    .cerd-people-evan-discription,.cerd-people-jada-discription,.cerd-people-aaron-discription{
+        font-size: 13px;
+        
+    }
+
+    .cerd-people-jada-data-avatar,.cerd-people-aaron-data-avatar,.cerd-people-evan-data-avatar{
+        width: 15%;
+    }
+
+    .botton-bar-menu{
+        max-width: 100%;              
+        white-space: normal;         
+        line-height: 200%;
+    }
+}
+
+@media (min-width:500px) and (max-width:1000px){
+    .menu{
+        display: block; 
+    }
+
+    .welcome-nav-bar-menu{
+        display: none;
+    }
+
+    .burger{
+        left: 100%;
+    }
+
+    .welcome-nav-bar-language-logo{
+        display: none;
+    }
+
+    .welcome-content-text p{
+        font-size: 50px;
+    }
+
+    #welcome-content-description{
+        font-size: 20px;
+    }
+
+    .welcome-content-button{
+        font-size:10px ;
+        width: 30%;
+    }
+
+    .game-text-discription{
+        font-size: 50px;
+        width: 60%;
+    }
+
+    .game-text-instructions,.game-text-instructions-solutions{
+        width: 60%;
+        font-size: 15px;
+        left: 0%;
+    }
+
+    #peculiarities-text-discription{
+        font-size: 65px;
+    }
+
+    .peculiarities-instructions-title{
+        font-size: 25px;      
+    }
+
+    .peculiarities-instructions{
+        width:30%;
+    }
+
+    .people-text-content{
+        top: 20%;
+    }
+
+    .people-text-discription{
+        width: 100%;
+    }
+
+    .people-text-question{
+        font-size: 18px;
+    }
+
+    .people-text-title{
+        font-size: 40px;
+    }
+
+    .people-text-discription{
+        font-size: 15px;
+    }
+
+    #people-text-button{
+        width: 75%;
+        font-size: 12px;
+    }
+
+    .cerd-people-evan{
+        width: 60%;
+        left: 10%;
+    }
+
+    .cerd-people-evan-discription{
+        font-size: 12px;
+    }
+
+    .card-people-jada{
+        width: 60%;
+    }
+
+    .cerd-people-jada-discription{
+        font-size: 12px;
+    }
+
+    .card-people-aaron{
+        width: 60%;
+    }
+
+    .cerd-people-aaron-discription{
+        font-size: 12px;
+    }
+
+    #connection-text-search-button{
+        font-size:12px;
+    }
+
+    .connection-text-title{
+        font-size: 50px;
+    }
+
+    .botton-bar-menu{
+        gap: 7%;
+        line-height: 150%;
+        width: 10%;
+        position: relative;
+        right: 20%;
+    }
+
+    .botton-bar-down-text p{
+        font-size: 9px;
+    }
+}
+@media (min-width:320px) and (max-width:480px){
+     .menu{
+        display: block; 
+    }
+
+    .welcome-nav-bar-menu{
+        display: none;
+    }
+
+    .burger{
+        left: 5%;
+    }
+
+    .welcome-nav-bar-language-logo{
+        display: none;
+    }
+
+    .welcome-logo{
+        width: 15%;
+    }
+
+    .welcome-content-text p{
+        font-size: 35px;
+    }
+
+    #welcome-content-description{
+        font-size: 20px;
+    }
+
+    .welcome-content-button{
+        width: 75%;
+    }
+
+    .welcome-bottom{
+        width: 30%;
+    }
+
+    .welcome-bottom-img{
+        left: 17%;
+    }
+
+    .game{
+        flex-direction: column;
+    }
+
+    .game-text{
+        top: 5%;
+        width: 90%;
+    }
+
+    .game-text-discription{
+        width: 80%;
+        font-size: 33px;
+    }
+
+    .game-text-instructions,.game-text-instructions-solutions{
+        width: 90%;
+        left: 0%;
+        font-size: 12px;
+    }
+
+    .game-text-line{
+        width: 89%;
+    }
+
+    .game-container{
+        width: 100%;
+    }
+
+    .game-container-slider {
+        width: 70%;
+        height: 50%;
+        bottom: 22%;
+        left: 10%;
+    }
+
+    .game-container-arrow{
+        left: 93%;
+    }
+
+    .peculiarities-text{
+        width: 80%;
+        left: 20%;
+    }
+
+    .peculiarities-instructions{
+        left: 20%;
+        width: 70%;
+    }
+
+    .system-text{
+        width: 100%;
+    }
+
+    .systeem-text-title{
+        font-size: 18px;
+    }
+
+    .system--text-discription{
+        font-size: 33px;
+    }
+
+    .system-table{
+        width: 90%;
+        left: 5%;
+    }
+
+    .people{
+        flex-direction: column;
+    }
+
+    .people-text{
+        position: relative;
+        bottom: 25%;
+        width: 100%;
+    }
+
+    .people-text-content{
+        width: 85%;
+    }
+
+    .people-text-question{
+        font-size: 18px;
+    }
+
+    .people-text-title{
+        font-size: 33px;
+    }
+
+    .people-text-discription{
+        width: 100%;
+    }
+
+    #people-text-button{
+        width: 90%;
+        height: 25%;
+    }
+
+    .card-people{
+        width: 100%;
+        bottom: 15%;
+        position: relative;
+    }
+
+    .cerd-people-evan{
+        width: 80%;
+        height: 30%;
+        left: 10%;
+    }
+
+    .cerd-people-evan-data p{
+        bottom: 35%;
+        width: 70%;
+    }
+
+    .cerd-people-evan-discription{
+        bottom: 10%;
+        font-size: 14px;
+    }
+
+    .cerd-people-evan-date{
+        position: relative;
+        top: 0%;
+        font-size: 12px;
+    }
+
+    .card-people-jada{
+        width: 80%;
+        height: 30%;
+        left: 10%;
+    }
+
+    .cerd-people-jada-data p{
+        width: 70%;
+    }
+
+    .cerd-people-jada-discription{
+        bottom: 10%;
+        font-size: 14px;
+    }
+
+    .cerd-people-jada-date{
+        position: relative;
+        top: 0%;
+        font-size: 12px;
+    }
+
+    .card-people-aaron{
+        width: 80%;
+        height: 30%;
+        left: 10%;
+    }
+
+    .cerd-people-aaron-data p{
+        width: 70%;
+    }
+
+    .cerd-people-aaron-discription{
+        bottom: 10%;
+        font-size: 14px;
+        bottom: 17%;
+    }
+
+    .cerd-people-aaron-date{
+        top: 85%;
+        font-size: 12px;
+        position: absolute;
+    }
+    
+    .connection-text{
+        width: 70%;
+    }
+
+    .connection-text-question{
+        font-size: 18px;
+    }
+
+    .connection-text-title{
+        font-size: 33px;
+    }
+
+    .connection-text-discription{
+        font-size: 14px;
+        width: 90%;
+    }
+
+    .connection-text-search{
+        width: 100%;
+        flex-direction: column;
+        display: flex;
+    }
+
+    #connection-text-search-input{
+        width: 90%;
+    }
+
+    #connection-text-search-button{
+        width: 90%;
+        left: 0%;
+        top: 10%;
+        font-size: 14px;
+    }
+
+    .botton-bar{
+        width: 100%;
+        flex-direction: column;
+    }
+
+    .botton-bar-logo{
+        bottom: 100%;
+        left: 45%;
+        width: 15%;
+        position: relative;
+    }
+
+    .botton-bar-menu{
+        width: 100%;
+        left: 0;
+    }
+
+    .botton-bar-logo-applications{
+        top: 30%;
+        position: absolute;
+        width: 60%;
+        left: 25%;
+    }
+
+    .botton-bar-down-text{
+        width: 100%;
+        flex-direction: column;
+    }
+
+    .botton-bar-down-text-company{
+        position: relative;
+        left: 15%;
+        bottom: 25%;
+        font-size: 12px;
+        width: 70%;
+    }
+
+    .botton-bar-down-text-legal-links{
+        font-size: 12px;
+        right: 5%;
+        position: relative;
+    }
+}
+ 
